@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "On the Period and Preperiod Conjectures for Greedy 2-Sumfree Sequences"
+type: software
+authors:
+  - family-names: Laclair
+    given-names: Jack
+    affiliation: "University of Oklahoma"
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/Burlierbeaver/sumfree-preperiod-conjecture"
+license: MIT
+keywords:
+  - sum-free sequence
+  - greedy sequence
+  - ultimate periodicity
+  - computational number theory
+abstract: "Tests of the period and preperiod conjectures of arXiv:2609.18522v1 for greedy 2-sumfree sequences: the printed preperiod formulas disagree with the true values (including the authors' own Example 11) in several clauses, while the period conjecture is confirmed in all cases tested."
+references:
+  - type: article
+    title: "Periodicity conjectures for all 2-sumfree sequences"
+    authors:
+      - family-names: van Berkel
+        given-names: Daan
+      - family-names: Bosma
+        given-names: Wieb
+    year: 2026
+    url: "https://arxiv.org/abs/2609.18522"
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.2609.18522

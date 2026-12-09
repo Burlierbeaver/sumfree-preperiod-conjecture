@@ -1,0 +1,62 @@
+
+==============================================================================
+1. Validation of the generator against the 20 x 20 tables K and P of the paper (Example 2)
+==============================================================================
+400 entries compared, 0 disagreements
+S_(3,7): (preperiod, period, modulus) = (4, 5, 16)
+S_(2,8): (preperiod, period, modulus) = (5, 2, 7)
+S_(12,30): (preperiod, period, modulus) = (36, 19, 71)
+S_(3,6): (preperiod, period, modulus) = (4, 4, 14)
+
+==============================================================================
+2. The sequences quoted in Example 18 of the paper
+==============================================================================
+S_(3,248) [d = 245]: preperiod 17340, period 2; Conjecture 9 predicts preperiod 17340
+S_(3,251) [d = 248]: preperiod 259, period 128; Conjecture 9 predicts preperiod 259
+S_(3,497) [d = 494]: preperiod 505, period 251; Conjecture 9 predicts preperiod 505
+S_(3,500) [d = 497]: preperiod 71709, period 2; Conjecture 9 predicts preperiod 71709
+S_(332,831) [d = 499]: preperiod 1003, period 666
+S_(332,832) [d = 500]: preperiod 1005, period 666
+
+==============================================================================
+3. Conjecture 9 (Definition 8) against the paper's own Example 11 (f = 9, h >= 3)
+==============================================================================
+r= 1 clause (a)     : 10 agree, 0 disagree
+r= 2 clause (b)     : 10 agree, 0 disagree
+r= 3 clause (c)     : 10 agree, 0 disagree
+r= 4 clause (c)     : 10 agree, 0 disagree
+r= 5 clause (c)     : 10 agree, 0 disagree
+r= 6 clause (c)     : 10 agree, 0 disagree
+r= 7 clause (c)     : 10 agree, 0 disagree
+r= 8 clause (c)     : 10 agree, 0 disagree
+r= 9 clause (d)     : 0 agree, 10 disagree; e.g. d=63 (h=3): Definition 8 gives 153, Example 11 lists 117
+r=10 clause (e)     : 10 agree, 0 disagree
+r=11 clause (j)     : 0 agree, 10 disagree; e.g. d=65 (h=3): Definition 8 gives 539, Example 11 lists 91
+r=12 clause (h2/i2) : 0 agree, 10 disagree; e.g. d=66 (h=3): Definition 8 gives 346, Example 11 lists 289
+r=13 clause (h2/i2) : 0 agree, 10 disagree; e.g. d=67 (h=3): Definition 8 gives 356, Example 11 lists 301
+r=14 clause (h0/i0) : 10 agree, 0 disagree
+r=15 clause (h1/i1) : 0 agree, 10 disagree; e.g. d=69 (h=3): Definition 8 gives 369, Example 11 lists 312
+r=16 clause (h1/i1) : 0 agree, 10 disagree; e.g. d=70 (h=3): Definition 8 gives 373, Example 11 lists 315
+r=17 clause (f)     : 10 agree, 0 disagree
+r=18 clause (g)     : 10 agree, 0 disagree
+Example 11 itself agrees with recomputation for all 234 values: True
+
+==============================================================================
+4. Conjecture 9 by clause, 5 <= f <= 40, d <= 250, h >= 3 (no small-h corrections apply)
+==============================================================================
+clause (a)     :   182 cases,     0 disagree with Definition 8
+clause (b)     :   182 cases,     0 disagree with Definition 8
+clause (c)     :  1751 cases,     0 disagree with Definition 8
+clause (d)     :   166 cases,   159 disagree with Definition 8; first: f=5, d=35: Definition 8 gives 85, actual 69
+clause (e)     :   165 cases,     0 disagree with Definition 8
+clause (f)     :   148 cases,     0 disagree with Definition 8
+clause (g)     :   148 cases,     0 disagree with Definition 8
+clause (h0/i0) :   158 cases,    52 disagree with Definition 8; first: f=5, d=38: Definition 8 gives 232, actual 228
+clause (h1/i1) :   547 cases,   231 disagree with Definition 8; first: f=6, d=46: Definition 8 gives 268, actual 225
+clause (h2/i2) :   528 cases,   368 disagree with Definition 8; first: f=7, d=52: Definition 8 gives 290, actual 241
+clause (j)     :   165 cases,   165 disagree with Definition 8; first: f=5, d=37: Definition 8 gives 347, actual 59
+
+==============================================================================
+5. Conjecture 5 (Definition 3) beyond the verified range: 5 <= f <= 10, 501 <= d <= 560
+==============================================================================
+360 cases, 0 disagreements
